@@ -41,8 +41,7 @@ uvicorn app:app --reload
 
 The application is deployed using Render.
 
-Live Application: https://hyundai-automotive-assistant.onrender.com
-
+Live Application:  https://hyundai-ai-assistant-2vj1.onrender.com
 ## GitHub Repository
 
-https://github.com/CHILIVERIMEGHANA13/Hyundai-Automotive-Assistant
+https://github.com/akulasumith/hyundai-ai-assistant.git
